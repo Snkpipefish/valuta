@@ -506,7 +506,7 @@ class NzFuturesTest(unittest.TestCase):
         policy = {"2026-01-01": 2.75}
         fut = fd.add_monthly_front({"2026-09-25": [["2026-12-14", "2027-03-14", 3.51], ["2027-03-08", "2027-06-06", 3.91], ["2027-06-14", "2027-09-12", 4.2]]},
                                    {"2026-08": 3.05})
-        curve = fd.build_curve("nz", {}, policy, fut)
+        curve = fd.build_curve("nz", {}, policy, fut, today=d(2026, 9, 25))
         self.assertEqual(curve["kind"], "futures")
         self.assertEqual(curve["date"], "2026-09-25")
         self.assertEqual(curve["points"], {})
@@ -522,7 +522,7 @@ class NzFuturesTest(unittest.TestCase):
         self.assertIn("syntetisk", curve["anchor"]["kind"])
         self.assertEqual(curve["confidence"], "lav")
         # Ferdig regnet basis for fronten overstyrer kontraktbasisen
-        with_basis = fd.build_curve("nz", {}, policy, fut, front_basis=0.25)
+        with_basis = fd.build_curve("nz", {}, policy, fut, front_basis=0.25, today=d(2026, 9, 25))
         self.assertAlmostEqual(with_basis["anchor"]["basis"], 0.25)
         self.assertIsNone(fd.build_curve("nz", {}, policy, {}))
         self.assertIsNone(fd.build_curve("nz", {}, {}, fut))

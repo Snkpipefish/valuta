@@ -1,8 +1,13 @@
 {
   "_kommentar": "Rentevedtak som BIS-serien ennå ikke har fanget opp. Brukes når BIS' dato er eldre enn vedtaksdatoen. Fjern posten når BIS er à jour. rate = ny styringsrente (Fed: midtpunkt i intervallet).",
   "jp": {
-    "date": "2026-09-18",
-    "rate": 1.25,
-    "note": "Bank of Japan hevet fra 1,00 til 1,25 % 18. september 2026"
+    "date": "2026-12-18",
+    "rate": 1.5,
+    "note": "Bank of Japan hevet fra 1,25 til 1,50 % 18. desember 2026"
+  },
+  "nz": {
+    "date": "2026-12-09",
+    "rate": 3.0,
+    "note": "RBNZ hevet fra 2,75 til 3,00 % 9. desember 2026"
   }
 }
