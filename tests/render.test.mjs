@@ -1,6 +1,6 @@
 /* Frontend-tester: hver seksjon rendres fra fixtures i jsdom, uten nettleser.
  * Kjør: node --test tests/render.test.mjs   (UPDATE_SNAPSHOTS=1 for å skrive idé-snapshots på nytt) */
-import { test } from "node:test";
+import { test, mock } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -11,6 +11,8 @@ const here = dirname(fileURLToPath(import.meta.url));
 const html = readFileSync(join(here, "..", "index.html"), "utf8");
 const fixture = (name) => JSON.parse(readFileSync(join(here, "fixtures", name), "utf8"));
 const TODAY = "2026-09-25";
+// Klokka fryses på fixture-dagen: «hevet nettopp», «møte om n dager» o.l. regnes fra dagens dato
+mock.timers.enable({ apis: ["Date"], now: new Date(`${TODAY}T12:00:00+02:00`) });
 
 // Ett jsdom-vindu for hele fila: ES-moduler importeres én gang og leser `document` ved kall.
 const dom = new JSDOM(html, { url: "https://example.test/" });

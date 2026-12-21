@@ -2304,12 +2304,13 @@ def curve_confidence(kind, synthetic_anchor):
     return "høy" if kind in ("futures", "ois", "swap") else "middels"
 
 
-def build_curve(cid, series, policy_series, futures_series=None, front_basis=None):
+def build_curve(cid, series, policy_series, futures_series=None, front_basis=None, today=None):
     """Lager dashboard-objektet for et lands rentekurve, inkl. reprising siste uke/måned.
     Finnes futures på styringsrenten (futures_series), overstyrer de banen og prisingen;
     statskurven beholdes for punktene (3 mnd, 10 år, terminkurs) og for skjøten utover
     siste kontrakt. front_basis: ferdig regnet basis for en syntetisk front (monthly_front_basis),
-    ellers regnes den av kontraktene (futures_basis)."""
+    ellers regnes den av kontraktene (futures_basis). today: dagens dato (for tester); uten
+    statskurve godtas bare futures fra siste uke regnet fra den."""
     series = series or {}
     policy_day, policy = latest(policy_series)
     # Kilder med flere delserier kan mangle de korte punktene på siste dag;
@@ -2326,7 +2327,7 @@ def build_curve(cid, series, policy_series, futures_series=None, front_basis=Non
     elif not futures_series or policy is None:
         return None
     else:
-        day = str(date.today())  # bare futures: «kurvedato» settes av futures-dagen under
+        day = str(today or date.today())  # bare futures: «kurvedato» settes av futures-dagen under
     kind, source = CURVE_SOURCES.get(cid, ("futures", "futures"))
     repricing, repricing_detail, y2_change, path_w1 = {}, {}, {}, None
     for label, days in (("w1", 7), ("m1", 30)) if metrics else ():

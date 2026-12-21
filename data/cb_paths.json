@@ -15,11 +15,11 @@
     "valid_until": "2026-11-04"
   },
   "nz": {
-    "level": 3.28,
-    "horizon": "endepunkt i OCR-banen",
-    "source": "RBNZ Monetary Policy Statement",
-    "as_of": "2026-08-19",
-    "valid_until": "2026-11-25"
+    "level": 3.5,
+    "horizon": "topp fra 1. kvartal 2028",
+    "source": "RBNZ Monetary Policy Statement, desember 2026",
+    "as_of": "2026-12-09",
+    "valid_until": "2027-03-17"
   },
   "no": {
     "level": 4.5,
