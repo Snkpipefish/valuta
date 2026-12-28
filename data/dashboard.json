@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:20:10+00:00",
+ "updated": "2026-12-28T17:17:29+00:00",
  "countries": [
   {
    "id": "us",
@@ -8,21 +8,21 @@
    "bank": "Federal Reserve",
    "flag": "🇺🇸",
    "fx": {
-    "value": 9.9711,
+    "value": 9.9552,
     "per": 1,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "index": false,
     "changes": {
-     "d1": 0.21,
-     "w1": -0.74,
-     "m1": 1.82,
-     "m3": 5.05,
-     "y1": -0.43
+     "d1": -0.16,
+     "w1": 0.05,
+     "m1": 2.09,
+     "m3": 4.72,
+     "y1": -0.59
     }
    },
    "rates": {
     "policy": 4.125,
-    "policy_date": "2026-12-25",
+    "policy_date": "2026-12-28",
     "policy_source": "Fed (FRED, midtpunkt i intervallet)",
     "policy_unconfirmed": null,
     "m3": 4.45,
@@ -45,7 +45,7 @@
     "date": "2026-12-09",
     "from": 3.875,
     "to": 4.125,
-    "fx_since": 1.51,
+    "fx_since": 1.29,
     "path12_change_bp": -5,
     "tone": "nøytral",
     "measured": [
@@ -103,19 +103,19 @@
      "10": 5.02
     },
     "repricing": {
-     "w1": 9,
-     "m1": 17
+     "w1": 2,
+     "m1": 15
     },
     "repricing_detail": {
      "w1": {
-      "level": 9,
+      "level": 2,
       "delivered": 0,
-      "remaining": 9
+      "remaining": 2
      },
      "m1": {
-      "level": 17,
+      "level": 15,
       "delivered": 25,
-      "remaining": -8
+      "remaining": -10
      }
     },
     "y2_change": {
@@ -123,83 +123,83 @@
      "m1": 22
     },
     "path_w1": [
-     4.123,
-     4.15,
+     4.125,
+     4.155,
      4.335,
      4.42,
      4.52,
-     4.59,
-     4.645,
+     4.6,
      4.67,
+     4.705,
+     4.73,
+     4.735,
+     4.735,
+     4.715,
+     4.685,
      4.675,
-     4.67,
-     4.665,
+     4.62,
+     4.633,
      4.64,
-     4.605,
-     4.595,
-     4.54,
-     4.547,
-     4.549,
-     4.547,
-     4.541,
-     4.529,
-     4.511,
-     4.488,
-     4.464,
-     4.449,
-     4.443
+     4.64,
+     4.634,
+     4.62,
+     4.598,
+     4.566,
+     4.534,
+     4.512,
+     4.504
     ],
     "implied": {
      "3m": 30,
-     "6m": 56,
-     "12m": 57,
-     "24m": 39
+     "6m": 58,
+     "12m": 58,
+     "24m": 38
     },
     "path": [
-     4.128,
+     4.125,
      4.155,
-     4.34,
+     4.335,
      4.425,
-     4.53,
-     4.615,
-     4.685,
-     4.715,
-     4.745,
-     4.75,
-     4.75,
-     4.725,
-     4.695,
-     4.685,
-     4.635,
+     4.535,
+     4.625,
+     4.7,
+     4.73,
+     4.76,
+     4.765,
+     4.76,
+     4.735,
+     4.7,
+     4.675,
+     4.625,
+     4.643,
+     4.654,
+     4.657,
      4.653,
-     4.664,
-     4.667,
-     4.663,
-     4.648,
-     4.623,
-     4.586,
-     4.548,
-     4.522,
-     4.512
+     4.638,
+     4.613,
+     4.576,
+     4.538,
+     4.512,
+     4.502
     ],
     "extreme": {
      "months": 9,
-     "level": 4.75,
-     "bp": 62
+     "level": 4.765,
+     "bp": 64
     },
     "anchor": {
-     "rate_front": 4.143,
+     "rate_front": 4.14,
      "basis": 0.015,
      "kind": "futures"
     },
     "synthetic_anchor": false,
     "govt_source": "amerikanske statspapirer (FRED)",
-    "futures_date": "2026-12-24",
+    "futures_date": "2026-12-28",
     "futures": [
      [
       "2026-12-01",
       "2026-12-31",
-      4.07
+      4.0675
      ],
      [
       "2027-01-01",
@@ -209,7 +209,7 @@
      [
       "2027-02-01",
       "2027-02-28",
-      4.355
+      4.35
      ],
      [
       "2027-03-01",
@@ -219,57 +219,57 @@
      [
       "2027-04-01",
       "2027-04-30",
-      4.545
+      4.55
      ],
      [
       "2027-05-01",
       "2027-05-31",
-      4.63
+      4.64
      ],
      [
       "2027-06-01",
       "2027-06-30",
-      4.7
+      4.715
      ],
      [
       "2027-07-01",
       "2027-07-31",
-      4.73
+      4.745
      ],
      [
       "2027-08-01",
       "2027-08-31",
-      4.76
+      4.775
      ],
      [
       "2027-09-01",
       "2027-09-30",
-      4.765
+      4.78
      ],
      [
       "2027-10-01",
       "2027-10-31",
-      4.765
+      4.775
      ],
      [
       "2027-11-01",
       "2027-11-30",
-      4.74
+      4.75
      ],
      [
       "2027-12-01",
       "2027-12-31",
-      4.71
+      4.715
      ],
      [
       "2028-01-01",
       "2028-01-31",
-      4.7
+      4.69
      ],
      [
       "2028-02-01",
       "2028-02-29",
-      4.65
+      4.64
      ]
     ],
     "govt_basis": 0.07994505494505466,
@@ -279,12 +279,12 @@
    "meeting": "2027-01-27",
    "next_meeting": {
     "date": "2027-01-27",
-    "bp": 22,
+    "bp": 21,
     "move": "heving",
     "source": "fed funds-futures per måned (CME via Yahoo)"
    },
    "fwd_fx_1y": {
-    "rate": 9.9561,
+    "rate": 9.9402,
     "pct": -0.15,
     "diff": 0.16,
     "from_curve": true
@@ -297,25 +297,25 @@
    "bank": "ECB",
    "flag": "🇪🇺",
    "fx": {
-    "value": 10.664,
+    "value": 10.6288,
     "per": 1,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "index": false,
     "changes": {
-     "d1": 0.37,
-     "w1": -0.89,
-     "m1": -0.66,
-     "m3": -1.16,
-     "y1": -9.66
+     "d1": -0.33,
+     "w1": -0.23,
+     "m1": -0.53,
+     "m3": -1.74,
+     "y1": -9.96
     }
    },
    "rates": {
     "policy": 2.75,
-    "policy_date": "2026-12-25",
+    "policy_date": "2026-12-28",
     "policy_source": "ECB",
     "policy_unconfirmed": null,
-    "m3": 2.793,
-    "y10": 3.295,
+    "m3": 2.842,
+    "y10": 3.3,
     "m3_source": "statspapir",
     "y10_source": "statsobligasjon",
     "policy_6m_change": 0.5
@@ -334,7 +334,7 @@
     "date": "2026-12-17",
     "from": 2.5,
     "to": 2.75,
-    "fx_since": 0.1,
+    "fx_since": -0.28,
     "path12_change_bp": 11,
     "tone": "haukete",
     "measured": [
@@ -350,7 +350,7 @@
    "ppp": {
     "rate": 0.709983,
     "year": "2025",
-    "valuation": -24.1,
+    "valuation": -24.2,
     "proxy": "Tyskland"
    },
    "cot": {
@@ -367,27 +367,27 @@
     "lev_pct_oi": -9.4
    },
    "curve": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "kind": "govt",
     "source": "AAA-statskurve eurosonen (ECB) – inkl. terminpremie",
     "points": {
-     "0.25": 2.793,
-     "0.5": 2.891,
-     "1": 2.993,
-     "2": 3.027,
-     "3": 3.012,
-     "5": 3.038,
-     "10": 3.295
+     "0.25": 2.842,
+     "0.5": 2.922,
+     "1": 3.001,
+     "2": 3.022,
+     "3": 3.008,
+     "5": 3.04,
+     "10": 3.3
     },
     "repricing": {
-     "w1": 18,
+     "w1": 7,
      "m1": -4
     },
     "repricing_detail": {
      "w1": {
-      "level": 18,
+      "level": 7,
       "delivered": 25,
-      "remaining": -7
+      "remaining": -18
      },
      "m1": {
       "level": -4,
@@ -396,93 +396,93 @@
      }
     },
     "y2_change": {
-     "w1": 16,
-     "m1": 0
+     "w1": 5,
+     "m1": 1
     },
     "path_w1": [
-     2.78,
-     2.821,
-     2.878,
-     2.937,
-     2.955,
-     2.965,
-     2.976,
-     2.986,
-     2.984,
-     2.967,
-     2.94,
-     2.916,
-     2.899,
-     2.889,
-     2.878,
-     2.867,
-     2.856,
-     2.846,
-     2.838,
-     2.831,
-     2.826,
-     2.823,
-     2.819,
-     2.81,
-     2.797
+     2.82,
+     2.864,
+     2.925,
+     2.993,
+     3.021,
+     3.044,
+     3.067,
+     3.084,
+     3.085,
+     3.062,
+     3.029,
+     3.001,
+     2.99,
+     2.99,
+     2.99,
+     2.99,
+     2.99,
+     2.99,
+     2.99,
+     2.989,
+     2.989,
+     2.988,
+     2.983,
+     2.969,
+     2.946
     ],
     "implied": {
-     "3m": 26,
-     "6m": 35,
-     "12m": 33,
+     "3m": 27,
+     "6m": 34,
+     "12m": 31,
      "24m": 27
     },
     "path": [
-     2.812,
-     2.861,
-     2.929,
-     3.007,
-     3.044,
-     3.074,
-     3.102,
-     3.126,
-     3.134,
-     3.123,
-     3.103,
-     3.087,
-     3.083,
-     3.086,
-     3.089,
-     3.09,
-     3.09,
-     3.087,
-     3.084,
-     3.078,
+     2.86,
+     2.901,
+     2.956,
+     3.02,
+     3.048,
      3.071,
-     3.062,
-     3.051,
-     3.038,
-     3.025
+     3.093,
+     3.111,
+     3.117,
+     3.105,
+     3.085,
+     3.069,
+     3.064,
+     3.066,
+     3.067,
+     3.067,
+     3.066,
+     3.065,
+     3.063,
+     3.059,
+     3.055,
+     3.05,
+     3.042,
+     3.033,
+     3.021
     ],
     "extreme": {
      "months": 8,
-     "level": 3.134,
-     "bp": 32
+     "level": 3.117,
+     "bp": 26
     },
     "anchor": {
-     "rate_3m": 2.793,
-     "basis": -0.019,
+     "rate_3m": 2.842,
+     "basis": -0.018,
      "kind": "marked"
     },
     "synthetic_anchor": false,
     "confidence": "middels"
    },
-   "vol30": 6.5,
+   "vol30": 6.6,
    "meeting": "2027-02-04",
    "next_meeting": {
     "date": "2027-02-04",
-    "bp_3m": 26,
+    "bp_3m": 27,
     "source": "rentekurven (3 mnd)"
    },
    "fwd_fx_1y": {
-    "rate": 10.8285,
-    "pct": 1.54,
-    "diff": -1.59,
+    "rate": 10.7919,
+    "pct": 1.53,
+    "diff": -1.58,
     "from_curve": true
    }
   },
@@ -493,16 +493,16 @@
    "bank": "Bank of Japan",
    "flag": "🇯🇵",
    "fx": {
-    "value": 6.157,
+    "value": 6.123,
     "per": 100,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "index": false,
     "changes": {
-     "d1": 0.1,
-     "w1": -1.2,
-     "m1": 0.02,
-     "m3": 3.05,
-     "y1": -4.11
+     "d1": -0.55,
+     "w1": -0.54,
+     "m1": 0.18,
+     "m3": 1.04,
+     "y1": -4.64
     }
    },
    "rates": {
@@ -510,8 +510,8 @@
     "policy_date": "2026-12-18",
     "policy_source": "BIS",
     "policy_unconfirmed": null,
-    "m3": 1.41,
-    "y10": 2.774,
+    "m3": 1.377,
+    "y10": 2.765,
     "m3_source": "statspapir",
     "y10_source": "statsobligasjon",
     "policy_6m_change": 0.5
@@ -530,7 +530,7 @@
     "date": "2026-12-18",
     "from": 1.25,
     "to": 1.5,
-    "fx_since": 0.01,
+    "fx_since": -0.6,
     "path12_change_bp": 0,
     "tone": "nøytral",
     "measured": [
@@ -546,7 +546,7 @@
    "ppp": {
     "rate": 97.08005,
     "year": "2025",
-    "valuation": -40.1,
+    "valuation": -40.3,
     "proxy": null
    },
    "cot": {
@@ -563,17 +563,17 @@
     "lev_pct_oi": -4.9
    },
    "curve": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "kind": "govt",
     "source": "japanske statsveksler (JSDA) og statsobligasjoner (MoF) – inkl. terminpremie",
     "points": {
-     "0.25": 1.41,
-     "0.5": 1.552,
-     "1": 1.774,
+     "0.25": 1.377,
+     "0.5": 1.554,
+     "1": 1.779,
      "2": 1.892,
-     "3": 1.946,
-     "5": 2.169,
-     "10": 2.774
+     "3": 1.947,
+     "5": 2.164,
+     "10": 2.765
     },
     "repricing": {
      "w1": 3,
@@ -582,8 +582,8 @@
     "repricing_detail": {
      "w1": {
       "level": 3,
-      "delivered": 25,
-      "remaining": -22
+      "delivered": 0,
+      "remaining": 3
      },
      "m1": {
       "level": -11,
@@ -592,93 +592,93 @@
      }
     },
     "y2_change": {
-     "w1": 3,
+     "w1": 2,
      "m1": -5
     },
     "path_w1": [
-     1.524,
-     1.553,
-     1.602,
-     1.674,
-     1.754,
-     1.861,
-     1.984,
-     2.095,
-     2.16,
-     2.158,
-     2.107,
+     1.5,
+     1.546,
+     1.617,
+     1.714,
+     1.799,
+     1.9,
+     2.008,
+     2.1,
+     2.152,
+     2.146,
+     2.101,
      2.057,
-     2.037,
-     2.041,
+     2.04,
      2.044,
-     2.046,
-     2.048,
-     2.051,
-     2.055,
-     2.061,
-     2.07,
-     2.083,
-     2.096,
-     2.104,
-     2.107
+     2.047,
+     2.049,
+     2.05,
+     2.053,
+     2.057,
+     2.064,
+     2.073,
+     2.086,
+     2.099,
+     2.108,
+     2.11
     ],
     "implied": {
-     "3m": 27,
-     "6m": 52,
+     "3m": 31,
+     "6m": 54,
      "12m": 57,
      "24m": 61
     },
     "path": [
-     1.49,
-     1.557,
-     1.653,
-     1.774,
-     1.856,
-     1.939,
-     2.022,
-     2.092,
-     2.131,
-     2.13,
-     2.101,
-     2.076,
-     2.069,
+     1.457,
+     1.543,
+     1.665,
+     1.811,
+     1.893,
+     1.969,
+     2.041,
+     2.102,
+     2.133,
+     2.127,
+     2.098,
+     2.073,
+     2.066,
+     2.073,
      2.077,
+     2.081,
      2.083,
-     2.087,
-     2.09,
-     2.093,
-     2.095,
-     2.099,
-     2.103,
-     2.109,
-     2.114,
+     2.086,
+     2.088,
+     2.092,
+     2.098,
+     2.105,
+     2.112,
      2.115,
-     2.112
+     2.113
     ],
     "extreme": {
      "months": 8,
-     "level": 2.131,
-     "bp": 64
+     "level": 2.133,
+     "bp": 68
     },
     "anchor": {
-     "rate_3m": 1.41,
+     "rate_3m": 1.377,
      "basis": -0.08,
      "kind": "marked"
     },
     "synthetic_anchor": false,
     "confidence": "middels"
    },
-   "vol30": 9.2,
+   "vol30": 9.4,
    "meeting": "2027-01-22",
    "next_meeting": {
     "date": "2027-01-22",
-    "bp_3m": 27,
+    "bp_3m": 31,
     "source": "rentekurven (3 mnd)"
    },
    "fwd_fx_1y": {
-    "rate": 6.3269,
-    "pct": 2.76,
-    "diff": -2.81,
+    "rate": 6.2916,
+    "pct": 2.75,
+    "diff": -2.8,
     "from_curve": true
    }
   },
@@ -689,16 +689,16 @@
    "bank": "Bank of England",
    "flag": "🇬🇧",
    "fx": {
-    "value": 12.738,
+    "value": 12.7233,
     "per": 1,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "index": false,
     "changes": {
-     "d1": 0.31,
-     "w1": -0.74,
-     "m1": -0.68,
-     "m3": 1.51,
-     "y1": -5.8
+     "d1": -0.12,
+     "w1": 0.01,
+     "m1": -0.57,
+     "m3": 0.9,
+     "y1": -5.91
     }
    },
    "rates": {
@@ -725,8 +725,8 @@
    "policy_change": null,
    "cb_path": null,
    "unemployment": {
-    "value": 4.7,
-    "period": "2026-09"
+    "value": 4.6,
+    "period": "2026-08"
    },
    "ppp": {
     "rate": 0.677133,
@@ -859,12 +859,12 @@
    "next_meeting": {
     "date": "2027-02-04",
     "bp_3m": 35,
-    "bp": 18,
+    "bp": 17,
     "move": "heving",
     "source": "rentekurven (1 og 3 mnd), fordelt på møtet"
    },
    "fwd_fx_1y": {
-    "rate": 12.7617,
+    "rate": 12.7469,
     "pct": 0.19,
     "diff": -0.19,
     "from_curve": true
@@ -877,25 +877,25 @@
    "bank": "Swiss National Bank",
    "flag": "🇨🇭",
    "fx": {
-    "value": 11.5299,
+    "value": 11.5068,
     "per": 1,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "index": false,
     "changes": {
-     "d1": 0.37,
-     "w1": -0.32,
-     "m1": -1.37,
-     "m3": 0.55,
-     "y1": -9.32
+     "d1": -0.2,
+     "w1": 0.2,
+     "m1": -1.39,
+     "m3": 0.68,
+     "y1": -9.5
     }
    },
    "rates": {
     "policy": 0.0,
-    "policy_date": "2026-12-18",
+    "policy_date": "2026-12-25",
     "policy_source": "SNB",
     "policy_unconfirmed": null,
     "m3": -0.045,
-    "y10": 0.592,
+    "y10": 0.613,
     "m3_source": "OECD (månedssnitt)",
     "y10_source": "statsobligasjon",
     "policy_6m_change": 0.0
@@ -936,101 +936,101 @@
     "lev_pct_oi": -13.0
    },
    "curve": {
-    "date": "2026-12-23",
+    "date": "2026-12-28",
     "kind": "govt",
     "source": "statskurve (SNB, publisert månedlig) forskjøvet daglig med SARON og 10-års rente – inkl. terminpremie",
     "points": {
-     "1": 0.26,
-     "2": 0.378,
-     "3": 0.437,
-     "5": 0.498,
-     "7": 0.54,
-     "10": 0.592
+     "1": 0.262,
+     "2": 0.382,
+     "3": 0.443,
+     "5": 0.509,
+     "7": 0.555,
+     "10": 0.613
     },
     "repricing": {
-     "w1": 4,
-     "m1": 4
+     "w1": 1,
+     "m1": -1
     },
     "repricing_detail": {
      "w1": {
-      "level": 4,
+      "level": 1,
       "delivered": 0,
-      "remaining": 4
+      "remaining": 1
      },
      "m1": {
-      "level": 4,
+      "level": -1,
       "delivered": 0,
-      "remaining": 4
+      "remaining": -1
      }
     },
     "y2_change": {
-     "w1": 3,
-     "m1": 3
+     "w1": 1,
+     "m1": -1
     },
     "path_w1": [
      0.0,
-     0.047,
-     0.115,
-     0.204,
-     0.264,
-     0.316,
-     0.36,
-     0.393,
-     0.414,
-     0.42,
-     0.419,
-     0.419,
-     0.425,
+     0.049,
+     0.12,
+     0.212,
+     0.275,
+     0.33,
+     0.376,
+     0.411,
      0.435,
-     0.443,
-     0.45,
-     0.455,
-     0.459,
-     0.463,
-     0.466,
-     0.468,
-     0.471,
-     0.473,
-     0.477,
-     0.481
+     0.444,
+     0.445,
+     0.447,
+     0.454,
+     0.465,
+     0.474,
+     0.482,
+     0.489,
+     0.495,
+     0.5,
+     0.505,
+     0.51,
+     0.516,
+     0.522,
+     0.528,
+     0.533
     ],
     "implied": {
-     "3m": 21,
+     "3m": 22,
      "6m": 38,
      "12m": 46,
-     "24m": 54
+     "24m": 55
     },
     "path": [
      0.0,
      0.049,
-     0.121,
-     0.214,
-     0.276,
-     0.332,
-     0.378,
-     0.414,
-     0.438,
-     0.448,
-     0.45,
+     0.122,
+     0.215,
+     0.278,
+     0.334,
+     0.381,
+     0.417,
+     0.442,
      0.452,
-     0.461,
-     0.472,
-     0.482,
-     0.49,
-     0.497,
-     0.503,
-     0.508,
-     0.514,
-     0.519,
-     0.525,
-     0.532,
-     0.538,
-     0.543
+     0.454,
+     0.457,
+     0.465,
+     0.477,
+     0.487,
+     0.495,
+     0.502,
+     0.509,
+     0.515,
+     0.52,
+     0.526,
+     0.533,
+     0.54,
+     0.546,
+     0.551
     ],
     "extreme": {
      "months": 24,
-     "level": 0.543,
-     "bp": 54
+     "level": 0.551,
+     "bp": 55
     },
     "anchor": {
      "rate_3m": 0.0,
@@ -1044,11 +1044,11 @@
    "meeting": "2027-03-18",
    "next_meeting": {
     "date": "2027-03-18",
-    "bp_3m": 21,
+    "bp_3m": 22,
     "source": "rentekurven (3 mnd)"
    },
    "fwd_fx_1y": {
-    "rate": 12.0269,
+    "rate": 12.0026,
     "pct": 4.31,
     "diff": -4.32,
     "from_curve": true
@@ -1061,16 +1061,16 @@
    "bank": "Bank of Canada",
    "flag": "🇨🇦",
    "fx": {
-    "value": 6.942,
+    "value": 6.9372,
     "per": 1,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "index": false,
     "changes": {
-     "d1": 0.33,
-     "w1": -0.22,
-     "m1": 1.58,
-     "m3": 3.25,
-     "y1": -5.15
+     "d1": -0.07,
+     "w1": 0.48,
+     "m1": 1.33,
+     "m3": 3.37,
+     "y1": -5.22
     }
    },
    "rates": {
@@ -1098,7 +1098,7 @@
     "date": "2026-12-09",
     "from": 2.5,
     "to": 2.75,
-    "fx_since": 0.63
+    "fx_since": 0.51
    },
    "cb_path": null,
    "unemployment": {
@@ -1108,7 +1108,7 @@
    "ppp": {
     "rate": 1.166683,
     "year": "2025",
-    "valuation": -18.8,
+    "valuation": -18.7,
     "proxy": null
    },
    "cot": {
@@ -1312,7 +1312,7 @@
     "govt_basis": -0.02247252747252726,
     "confidence": "høy"
    },
-   "vol30": 7.8,
+   "vol30": 7.9,
    "meeting": "2027-01-27",
    "next_meeting": {
     "date": "2027-01-27",
@@ -1321,7 +1321,7 @@
     "source": "CORRA-futures 1 mnd og 3 mnd (Montréal-børsen)"
    },
    "fwd_fx_1y": {
-    "rate": 7.0322,
+    "rate": 7.0274,
     "pct": 1.3,
     "diff": -1.34,
     "from_curve": true
@@ -1334,16 +1334,16 @@
    "bank": "Reserve Bank of Australia",
    "flag": "🇦🇺",
    "fx": {
-    "value": 6.4977,
+    "value": 6.4717,
     "per": 1,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "index": false,
     "changes": {
-     "d1": 0.52,
-     "w1": 0.43,
-     "m1": -0.08,
-     "m3": -2.58,
-     "y1": -3.19
+     "d1": -0.4,
+     "w1": 0.34,
+     "m1": -0.48,
+     "m3": -3.08,
+     "y1": -3.58
     }
    },
    "rates": {
@@ -1370,13 +1370,13 @@
    "policy_change": null,
    "cb_path": null,
    "unemployment": {
-    "value": 4.830832,
-    "period": "2026-11"
+    "value": 4.864832,
+    "period": "2026-10"
    },
    "ppp": {
     "rate": 1.398943,
     "year": "2025",
-    "valuation": -8.8,
+    "valuation": -9.1,
     "proxy": null
    },
    "cot": {
@@ -1452,18 +1452,18 @@
      4.84,
      4.835,
      4.808,
-     4.776,
+     4.777,
      4.749,
      4.752,
-     4.795,
+     4.796,
      4.852,
-     4.889
+     4.89
     ],
     "implied": {
      "3m": -1,
      "6m": -13,
      "12m": -46,
-     "24m": -59
+     "24m": -58
     },
     "path": [
      4.85,
@@ -1485,12 +1485,12 @@
      4.24,
      4.21,
      4.183,
-     4.151,
+     4.152,
      4.124,
      4.127,
-     4.17,
+     4.171,
      4.227,
-     4.264
+     4.265
     ],
     "extreme": {
      "months": 20,
@@ -1597,10 +1597,10 @@
       4.205
      ]
     ],
-    "govt_basis": -0.08357142857142885,
+    "govt_basis": -0.08406593406593443,
     "confidence": "høy"
    },
-   "vol30": 4.2,
+   "vol30": 4.3,
    "meeting": "2027-02-09",
    "next_meeting": {
     "date": "2027-02-09",
@@ -1609,7 +1609,7 @@
     "source": "30-dagers cash rate-futures (ASX)"
    },
    "fwd_fx_1y": {
-    "rate": 6.494,
+    "rate": 6.468,
     "pct": -0.06,
     "diff": 0.06,
     "from_curve": true
@@ -1622,16 +1622,16 @@
    "bank": "Reserve Bank of New Zealand",
    "flag": "🇳🇿",
    "fx": {
-    "value": 5.3709,
+    "value": 5.3539,
     "per": 1,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "index": false,
     "changes": {
-     "d1": 0.44,
-     "w1": 0.18,
-     "m1": 0.25,
-     "m3": -0.2,
-     "y1": -8.1
+     "d1": -0.32,
+     "w1": 0.27,
+     "m1": 0.16,
+     "m3": -0.66,
+     "y1": -8.4
     }
    },
    "rates": {
@@ -1654,7 +1654,7 @@
     "date": "2026-12-09",
     "from": 2.75,
     "to": 3.0,
-    "fx_since": 0.7
+    "fx_since": 0.33
    },
    "cb_path": {
     "level": 3.5,
@@ -1670,7 +1670,7 @@
    "ppp": {
     "rate": 1.472957,
     "year": "2025",
-    "valuation": -20.7,
+    "valuation": -20.8,
     "proxy": null
    },
    "cot": {
@@ -1819,7 +1819,7 @@
     "source": "rentekurven (3 mnd)"
    },
    "fwd_fx_1y": {
-    "rate": 5.4434,
+    "rate": 5.4261,
     "pct": 1.35,
     "diff": -1.39,
     "from_curve": false
@@ -1832,21 +1832,21 @@
    "bank": "Riksbanken",
    "flag": "🇸🇪",
    "fx": {
-    "value": 0.9489,
+    "value": 0.9462,
     "per": 1,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "index": false,
     "changes": {
-     "d1": 0.24,
-     "w1": -0.03,
-     "m1": -0.81,
-     "m3": -0.93,
-     "y1": -13.13
+     "d1": -0.29,
+     "w1": -0.11,
+     "m1": -0.76,
+     "m3": -0.98,
+     "y1": -13.39
     }
    },
    "rates": {
     "policy": 2.0,
-    "policy_date": "2026-12-23",
+    "policy_date": "2026-12-28",
     "policy_source": "Riksbanken",
     "policy_unconfirmed": null,
     "m3": 2.329,
@@ -1881,7 +1881,7 @@
    "ppp": {
     "rate": 8.548493,
     "year": "2025",
-    "valuation": -18.6,
+    "valuation": -18.8,
     "proxy": null
    },
    "cot": null,
@@ -1997,7 +1997,7 @@
     "source": "rentekurven (3 mnd)"
    },
    "fwd_fx_1y": {
-    "rate": 0.9678,
+    "rate": 0.9651,
     "pct": 2.0,
     "diff": -2.05,
     "from_curve": true
@@ -2010,16 +2010,16 @@
    "bank": "Norges Bank",
    "flag": "🇳🇴",
    "fx": {
-    "value": 110.87,
+    "value": 110.93,
     "per": 1,
-    "date": "2026-12-23",
+    "date": "2026-12-28",
     "index": true,
     "changes": {
-     "d1": 0.23,
-     "w1": -1.62,
-     "m1": -0.1,
-     "m3": 0.33,
-     "y1": -7.32
+     "d1": 0.05,
+     "w1": -0.1,
+     "m1": 0.17,
+     "m3": 0.23,
+     "y1": -7.27
     }
    },
    "rates": {
@@ -2059,7 +2059,7 @@
    "ppp": {
     "rate": 9.451661,
     "year": "2025",
-    "valuation": -5.2,
+    "valuation": -5.1,
     "proxy": null
    },
    "cot": null,
@@ -2169,7 +2169,7 @@
     "synthetic_anchor": false,
     "confidence": "middels"
    },
-   "vol30": 6.3,
+   "vol30": 6.2,
    "meeting": "2027-01-21",
    "next_meeting": {
     "date": "2027-01-21",
@@ -2190,45 +2190,45 @@
    }
   },
   "brent_fut": {
-   "value": 90.8,
-   "date": "2026-12-24",
+   "value": 89.84,
+   "date": "2026-12-28",
    "changes": {
-    "d1": 0.17,
-    "w1": 1.27,
-    "m1": 2.28,
+    "d1": -1.06,
+    "w1": -0.85,
+    "m1": -1.1,
     "y1": null
    },
    "contract": "feb. 2027-kontrakten (BZG27)"
   },
   "ttf": {
-   "value": 63.84,
-   "date": "2026-12-24",
+   "value": 65.95,
+   "date": "2026-12-28",
    "changes": {
-    "d1": -4.01,
-    "w1": -8.53,
-    "m1": -30.21,
+    "d1": 3.26,
+    "w1": -3.48,
+    "m1": -19.98,
     "y1": null
    },
-   "contract": "jan. 2027-kontrakten (TTFF27)"
+   "contract": "feb. 2027-kontrakten (TTFG27)"
   },
   "vix": {
-   "value": 15.68,
-   "date": "2026-12-23",
+   "value": 14.82,
+   "date": "2026-12-24",
    "changes": {
-    "d1": -9.63,
-    "w1": -34.03,
-    "m1": -41.1,
-    "y1": 12.0
+    "d1": -5.48,
+    "w1": -27.28,
+    "m1": -43.78,
+    "y1": 10.02
    }
   },
   "audjpy": {
-   "value": 105.534,
-   "date": "2026-12-24",
+   "value": 105.694,
+   "date": "2026-12-28",
    "changes": {
-    "d1": 0.42,
-    "w1": 1.65,
-    "m1": -0.1,
-    "y1": 0.96
+    "d1": 0.15,
+    "w1": 0.88,
+    "m1": -0.66,
+    "y1": 1.11
    }
   },
   "brent_nok_corr": 0.22,
@@ -2240,87 +2240,69 @@
    "avg90": 11.66
   },
   "brent_next": {
-   "value": 88.22,
-   "date": "2026-12-24",
+   "value": 87.48,
+   "date": "2026-12-28",
    "contract": "mar. 2027-kontrakten (BZH27)"
   },
   "brent_spread": {
-   "value": 2.58,
-   "date": "2026-12-24"
+   "value": 2.36,
+   "date": "2026-12-28"
   }
  },
  "sources": {
   "fx": {
    "ok": true,
    "error": null,
-   "latest": "2026-12-24",
-   "fetched": "2026-12-25"
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28"
   },
   "brent": {
    "ok": true,
    "error": null,
    "latest": "2026-12-22",
-   "fetched": "2026-12-25"
-  },
-  "brent_fut": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-24",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
   "ttf": {
    "ok": true,
    "error": null,
-   "latest": "2026-12-24",
-   "fetched": "2026-12-25"
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28"
   },
-  "irlt": {
+  "brent_fut": {
    "ok": true,
    "error": null,
-   "latest": "2026-11",
-   "fetched": "2026-12-25"
-  },
-  "i44": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-23",
-   "fetched": "2026-12-25"
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28"
   },
   "ir3": {
    "ok": true,
    "error": null,
    "latest": "2026-11",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
-  "pce_core": {
+  "irlt": {
    "ok": true,
    "error": null,
    "latest": "2026-11",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
   "ons_cpi": {
    "ok": true,
    "error": null,
    "latest": "2026-11",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
-  "boc_core": {
+  "i44": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28"
+  },
+  "pce_core": {
    "ok": true,
    "error": null,
    "latest": "2026-11",
-   "fetched": "2026-12-25"
-  },
-  "ssb_kpi_jae": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-11",
-   "fetched": "2026-12-25"
-  },
-  "vix": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-23",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
   "abs_trimmed": {
    "ok": false,
@@ -2328,137 +2310,143 @@
    "latest": "2026-10",
    "fetched": "2026-12-22"
   },
-  "scb_kpif": {
+  "boc_core": {
    "ok": true,
    "error": null,
    "latest": "2026-11",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
-  "unemployment": {
+  "ssb_kpi_jae": {
    "ok": true,
    "error": null,
    "latest": "2026-11",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
-  "curve_jp": {
+  "vix": {
    "ok": true,
    "error": null,
    "latest": "2026-12-24",
-   "fetched": "2026-12-25"
-  },
-  "cpi_core": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-11",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
   "ppp": {
    "ok": true,
    "error": null,
    "latest": "2025",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
-  "curve_gb": {
+  "scb_kpif": {
    "ok": true,
    "error": null,
-   "latest": "2026-12-17",
-   "fetched": "2026-12-25"
+   "latest": "2026-11",
+   "fetched": "2026-12-28"
   },
-  "curve_ca": {
+  "unemployment": {
    "ok": true,
    "error": null,
-   "latest": "2026-12-24",
-   "fetched": "2026-12-25"
+   "latest": "2026-11",
+   "fetched": "2026-12-28"
   },
-  "curve_us": {
+  "curve_jp": {
    "ok": true,
    "error": null,
-   "latest": "2026-12-22",
-   "fetched": "2026-12-25"
+   "latest": "2026-12-25",
+   "fetched": "2026-12-28"
   },
   "cpi": {
    "ok": true,
    "error": null,
    "latest": "2026-11",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
+  },
+  "curve_gb": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-17",
+   "fetched": "2026-12-28"
+  },
+  "cpi_core": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-11",
+   "fetched": "2026-12-28"
+  },
+  "curve_ca": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-24",
+   "fetched": "2026-12-28"
+  },
+  "curve_us": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-22",
+   "fetched": "2026-12-28"
   },
   "curve_no": {
    "ok": true,
    "error": null,
    "latest": "2026-12-23",
-   "fetched": "2026-12-25"
-  },
-  "cot": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-21",
-   "fetched": "2026-12-25"
-  },
-  "futures_au": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-24",
-   "fetched": "2026-12-25"
-  },
-  "curve_ch": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-23",
-   "fetched": "2026-12-25"
-  },
-  "futures_nz": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-24",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
   "curve_au": {
    "ok": true,
    "error": null,
    "latest": "2026-12-23",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
+  },
+  "futures_au": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-24",
+   "fetched": "2026-12-28"
+  },
+  "cot": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-21",
+   "fetched": "2026-12-28"
+  },
+  "futures_nz": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-24",
+   "fetched": "2026-12-28"
+  },
+  "curve_ch": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28"
+  },
+  "policy_se": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28"
   },
   "policy_no": {
    "ok": true,
    "error": null,
    "latest": "2026-12-23",
-   "fetched": "2026-12-25"
-  },
-  "policy_se": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-23",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
   "policy_ca": {
    "ok": true,
    "error": null,
    "latest": "2026-12-23",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
   "policy_us": {
    "ok": true,
    "error": null,
-   "latest": "2026-12-25",
-   "fetched": "2026-12-25"
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28"
   },
   "policy_gb": {
    "ok": true,
    "error": null,
    "latest": "2026-12-23",
-   "fetched": "2026-12-25"
-  },
-  "policy_au": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-23",
-   "fetched": "2026-12-25"
-  },
-  "policy_ch": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-18",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
   "futures_ca": {
    "ok": false,
@@ -2466,11 +2454,36 @@
    "latest": "2026-12-23",
    "fetched": "2026-12-24"
   },
+  "policy_au": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-23",
+   "fetched": "2026-12-28"
+  },
   "cb_path_us": {
    "ok": true,
    "error": null,
    "latest": "2026-12-09",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
+  },
+  "policy_ch": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-25",
+   "fetched": "2026-12-28"
+  },
+  "futures_us": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28"
+  },
+  "cb_path_se": {
+   "ok": false,
+   "error": "fant ikke prognosen i SEQRATENAYNA",
+   "latest": "2026-09-24",
+   "fetched": "2026-10-02",
+   "warn": "bruker manuell reserve i cb_paths.json"
   },
   "policy": {
    "ok": false,
@@ -2485,71 +2498,58 @@
    "fetched": "2026-10-02",
    "warn": "bruker manuell reserve i cb_paths.json"
   },
-  "cb_path_se": {
-   "ok": false,
-   "error": "fant ikke prognosen i SEQRATENAYNA",
-   "latest": "2026-09-24",
-   "fetched": "2026-10-02",
-   "warn": "bruker manuell reserve i cb_paths.json"
-  },
-  "futures_us": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-24",
-   "fetched": "2026-12-25"
-  },
-  "policy_ea": {
-   "ok": true,
-   "error": null,
-   "latest": "2026-12-25",
-   "fetched": "2026-12-25"
-  },
   "curve_ea": {
    "ok": true,
    "error": null,
-   "latest": "2026-12-23",
-   "fetched": "2026-12-25"
+   "latest": "2026-12-24",
+   "fetched": "2026-12-28"
   },
   "tbill_jp": {
    "ok": true,
    "error": null,
-   "latest": "2026-12-25",
-   "fetched": "2026-12-25",
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28",
    "optional": true,
    "note": "valgfri: JSDA takstbegrenser delte IP-er; uten veksler bruker JPY-kurven MoFs obligasjonsrenter med syntetisk nåpunkt"
+  },
+  "policy_ea": {
+   "ok": true,
+   "error": null,
+   "latest": "2026-12-28",
+   "fetched": "2026-12-28"
   },
   "curve_se": {
    "ok": true,
    "error": null,
    "latest": "2026-12-23",
-   "fetched": "2026-12-25"
+   "fetched": "2026-12-28"
   },
   "policy_jp": {
    "ok": true,
    "error": null,
    "latest": "2026-12-18",
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-28",
    "warn": null
   },
   "policy_nz": {
    "ok": true,
    "error": null,
    "latest": "2026-12-11",
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-28",
    "warn": null
   },
   "cb_path_nz": {
    "ok": true,
    "error": null,
    "latest": "2026-12-09",
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-28",
    "warn": null
   },
   "manual_meetings": {
    "ok": true,
    "error": null,
    "latest": "2026-12-21",
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-28",
    "warn": null,
    "valid_until": "2027-11-17"
   },
@@ -2557,7 +2557,7 @@
    "ok": true,
    "error": null,
    "latest": "2026-12-18",
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-28",
    "warn": null,
    "note": "jp er bekreftet av serien og kan fjernes; nz er bekreftet av serien og kan fjernes",
    "entries": 2
@@ -2566,7 +2566,7 @@
    "ok": true,
    "error": null,
    "latest": null,
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-28",
    "warn": null,
    "note": null,
    "entries": 0
@@ -2575,7 +2575,7 @@
    "ok": true,
    "error": null,
    "latest": "2026-09-24",
-   "fetched": "2026-12-25",
+   "fetched": "2026-12-28",
    "warn": "utløpt (ny rapport er kommet): no, se; i bruk for no, nz, se; resten er reserve",
    "note": "utløpt (ny rapport er kommet): no, se; i bruk for no, nz, se; resten er reserve",
    "entries": 4
